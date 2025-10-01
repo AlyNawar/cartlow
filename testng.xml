@@ -1,0 +1,9 @@
+<classes>
+    <class name="pages.Login">
+        <methods>
+            <include name="testOpenLoginPage"/>
+            <include name="testLogin"/>
+            <include name="openLaptopTab"/>
+        </methods>
+    </class>
+</classes>
